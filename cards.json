@@ -1,10 +1,11 @@
 {
   "cards": [
     {
-      "title": "The Bodyguard",
+      "title": "You Can See Everything",
       "app": "com.nuvio.tv",
+      "value": "IMDb 8.8",
       "subtitle": "Trending movie · 2026",
-      "image": "https://images.metahub.space/poster/small/tt6611324/img"
+      "image": "https://images.metahub.space/poster/small/tt45368240/img"
     },
     {
       "title": "The Body",
@@ -13,25 +14,10 @@
       "image": "https://images.metahub.space/poster/small/tt8014982/img"
     },
     {
-      "title": "The Odyssey",
+      "title": "The Mosquito Bowl",
       "app": "com.nuvio.tv",
-      "value": "IMDb 8.4",
       "subtitle": "Trending movie · 2026",
-      "image": "https://images.metahub.space/poster/small/tt33764258/img"
-    },
-    {
-      "title": "MobLand",
-      "app": "com.nuvio.tv",
-      "value": "IMDb 8.3",
-      "subtitle": "Trending series · 2025",
-      "image": "https://images.metahub.space/poster/small/tt31510819/img"
-    },
-    {
-      "title": "You Can See Everything",
-      "app": "com.nuvio.tv",
-      "value": "IMDb 7.9",
-      "subtitle": "Trending movie · 2026",
-      "image": "https://images.metahub.space/poster/small/tt45368240/img"
+      "image": "https://images.metahub.space/poster/small/tt36413910/img"
     },
     {
       "title": "The Lord of the Rings: The Rings of Pow…",
@@ -41,17 +27,31 @@
       "image": "https://images.metahub.space/poster/small/tt7631058/img"
     },
     {
-      "title": "Steps",
+      "title": "The Odyssey",
       "app": "com.nuvio.tv",
+      "value": "IMDb 8.4",
       "subtitle": "Trending movie · 2026",
-      "image": "https://images.metahub.space/poster/small/tt14413964/img"
+      "image": "https://images.metahub.space/poster/small/tt33764258/img"
     },
     {
-      "title": "Dexter: Resurrection",
+      "title": "The Hunting Wives",
       "app": "com.nuvio.tv",
-      "value": "IMDb 9.0",
+      "value": "IMDb 6.8",
       "subtitle": "Trending series · 2025",
-      "image": "https://images.metahub.space/poster/small/tt33043892/img"
+      "image": "https://images.metahub.space/poster/small/tt31038430/img"
+    },
+    {
+      "title": "The Bodyguard",
+      "app": "com.nuvio.tv",
+      "subtitle": "Trending movie · 2026",
+      "image": "https://images.metahub.space/poster/small/tt6611324/img"
+    },
+    {
+      "title": "MobLand",
+      "app": "com.nuvio.tv",
+      "value": "IMDb 8.3",
+      "subtitle": "Trending series · 2025",
+      "image": "https://images.metahub.space/poster/small/tt31510819/img"
     }
   ]
 }
