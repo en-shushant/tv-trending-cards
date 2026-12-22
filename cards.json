@@ -1,36 +1,10 @@
 {
   "cards": [
     {
-      "title": "You Can See Everything",
-      "app": "com.nuvio.tv",
-      "value": "IMDb 7.9",
-      "subtitle": "Trending movie · 2026",
-      "image": "https://images.metahub.space/poster/small/tt45368240/img"
-    },
-    {
-      "title": "Pride and Prejudice",
-      "app": "com.nuvio.tv",
-      "subtitle": "Trending series · 2026",
-      "image": "https://images.metahub.space/poster/small/tt36475261/img"
-    },
-    {
-      "title": "En nombre de otro",
+      "title": "Ray Gunn",
       "app": "com.nuvio.tv",
       "subtitle": "Trending movie · 2026",
-      "image": "https://images.metahub.space/poster/small/tt38973703/img"
-    },
-    {
-      "title": "The Murder of JonBenét Ramsey",
-      "app": "com.nuvio.tv",
-      "subtitle": "Trending series · 2026",
-      "image": "https://images.metahub.space/poster/small/tt31614143/img"
-    },
-    {
-      "title": "The Odyssey",
-      "app": "com.nuvio.tv",
-      "value": "IMDb 8.4",
-      "subtitle": "Trending movie · 2026",
-      "image": "https://images.metahub.space/poster/small/tt33764258/img"
+      "image": "https://images.metahub.space/poster/small/tt18270542/img"
     },
     {
       "title": "Dexter: Resurrection",
@@ -40,11 +14,37 @@
       "image": "https://images.metahub.space/poster/small/tt33043892/img"
     },
     {
-      "title": "Clayface",
+      "title": "Dune",
       "app": "com.nuvio.tv",
-      "value": "IMDb 7.4",
+      "value": "IMDb 8.0",
+      "subtitle": "Trending movie · 2021",
+      "image": "https://images.metahub.space/poster/small/tt1160419/img"
+    },
+    {
+      "title": "The Murder of JonBenét Ramsey",
+      "app": "com.nuvio.tv",
+      "subtitle": "Trending series · 2026",
+      "image": "https://images.metahub.space/poster/small/tt31614143/img"
+    },
+    {
+      "title": "En nombre de otro",
+      "app": "com.nuvio.tv",
       "subtitle": "Trending movie · 2026",
-      "image": "https://images.metahub.space/poster/small/tt34890576/img"
+      "image": "https://images.metahub.space/poster/small/tt38973703/img"
+    },
+    {
+      "title": "Black Clover",
+      "app": "com.nuvio.tv",
+      "value": "IMDb 8.2",
+      "subtitle": "Trending series · 2017",
+      "image": "https://images.metahub.space/poster/small/tt7441658/img"
+    },
+    {
+      "title": "Dune: Part Two",
+      "app": "com.nuvio.tv",
+      "value": "IMDb 8.4",
+      "subtitle": "Trending movie · 2024",
+      "image": "https://images.metahub.space/poster/small/tt15239678/img"
     },
     {
       "title": "Nocturne",
